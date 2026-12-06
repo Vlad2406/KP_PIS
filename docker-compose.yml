@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  api:
+    build: .
+    container_name: warranty_api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./final_model:/app/final_model
+
+  web:
+    build: .
+    container_name: warranty_web
+    command: python -m streamlit run app.py --server.port 8501
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api

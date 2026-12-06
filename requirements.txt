@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+streamlit
+requests
+torch
+transformers
+pymorphy2
+razdel
+seqeval
+evaluate
+datasets
+accelerate
+pandas
